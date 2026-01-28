@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+pending_task:
+  title: Buy groceries
+  description: Milk, eggs, bread, and vegetables
+  completed: false
+
+completed_task:
+  title: Finish project proposal
+  description: Write and submit the Q1 project proposal document
+  completed: true
+
+urgent_task:
+  title: Call the dentist
+  description: Schedule annual checkup appointment
+  completed: false
+
+minimal_task:
+  title: Quick reminder
+  description:
+  completed: false
